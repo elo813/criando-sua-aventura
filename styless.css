@@ -1,0 +1,33 @@
+body {
+    background-color: #8ad892;
+    color: rgb(14, 49, 7);
+    font-family: "Edu NSW ACT Hand Cursive", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button {
+    background-color: #0b3305;
+    color: white;
+    font-family: "Edu NSW ACT Hand Cursive", sans-serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
+
+main {
+    text-align: center;
+    max-width: 90%;
+}
+
+img {
+    max-width: 90%;
+}
